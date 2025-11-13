@@ -1,4 +1,5 @@
 using Global_MS.Repository;
+using Global_MS.Service;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +14,8 @@ builder.Services.AddScoped<IPromptRepository, PromptRepository>(provider =>
 
     return new PromptRepository(connectionString);
 });
+
+builder.Services.AddSingleton<ICacheService, CacheService>();
 
 var app = builder.Build();
 

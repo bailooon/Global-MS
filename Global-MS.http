@@ -1,6 +1,6 @@
 @Global_MS_HostAddress = http://localhost:5222
 
-GET {{Global_MS_HostAddress}}/weatherforecast/
+GET {{Global_MS_HostAddress}}/prompt/
 Accept: application/json
 
 ###
